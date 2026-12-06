@@ -9,9 +9,12 @@
 <meta property="og:title" content="Abood Alkhaldi">
 <meta property="og:description" content="Final-year software engineering student building backend systems in .NET and Laravel. Work: TouchWood, Fonolog and NORM.">
 <meta property="og:url" content="https://aboodalkhaldi.me/">
-<meta property="og:image" content="https://aboodalkhaldi.me/og.png">
+<meta property="og:image" content="https://aboodalkhaldi.me/images/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <title>Abood Alkhaldi</title>
+<link rel="alternate" hreflang="en" href="https://aboodalkhaldi.me/">
+<link rel="alternate" hreflang="tr" href="https://aboodalkhaldi.me/tr/">
+<link rel="alternate" hreflang="x-default" href="https://aboodalkhaldi.me/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -103,6 +106,10 @@
   .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
   .btn.primary:hover { background: var(--head); border-color: var(--head); color: var(--accent-ink); }
 
+  .lang { display: flex; align-items: center; gap: var(--s1); margin-top: var(--s2); font-size: 14px; line-height: 20px; color: var(--muted); }
+  .lang a { color: var(--muted); padding: 2px 0; border-bottom: 1px solid transparent; transition: color 0.2s, border-color 0.2s; }
+  .lang a:hover { color: var(--accent); border-color: var(--accent); }
+  .lang a[aria-current="true"] { color: var(--head); font-weight: 600; }
   .nav { display: flex; flex-direction: column; gap: var(--s2); margin-top: var(--s8); }
   .nav a {
     display: inline-flex;
@@ -265,6 +272,7 @@
         <a class="btn primary" href="cv.pdf">Resume ↓</a>
         <a class="btn" href="mailto:abood.alkhaldi004@gmail.com">abood.alkhaldi004@gmail.com</a>
       </div>
+      <p class="lang"><a href="/" lang="en" aria-current="true">EN</a><span aria-hidden="true">·</span><a href="/tr/" lang="tr" hreflang="tr">TR</a></p>
 
       <nav class="nav" aria-label="Sections">
         <a href="#about" class="active" data-link="about">About</a>
@@ -306,7 +314,7 @@
 
         <article class="project">
           <div class="shot">
-            <img src="images/touchwood.webp" alt="TouchWood store home page in English, with the product categories and the aluminum profiles banner" width="960" height="480" loading="lazy">
+            <img src="images/touchwood.webp" alt="TouchWood store home page in Arabic, with the product categories and the kitchen and wardrobe accessories banner" width="960" height="480" loading="lazy">
           </div>
           <div>
             <h3><a href="https://touchwoodksa.com" target="_blank" rel="noopener">TouchWood<span class="arrow" aria-hidden="true">↗</span></a></h3>
@@ -357,20 +365,8 @@
         </article>
 
         <article class="project">
-          <!-- Placeholder until the screenshot arrives: then replace this svg with
-               <img src="images/mechanic.webp" alt="Mechanic Shop work-order screen" width="960" height="480" loading="lazy"> -->
-          <div class="shot" aria-hidden="true">
-            <svg viewBox="0 0 176 88" preserveAspectRatio="xMidYMid slice">
-              <rect class="f1" width="176" height="88"/>
-              <rect class="f2" x="10" y="10" width="34" height="68" rx="3"/>
-              <rect class="f2" x="52" y="10" width="114" height="10" rx="2"/>
-              <rect class="f2" x="52" y="28" width="114" height="10" rx="2"/>
-              <rect class="f2" x="52" y="46" width="114" height="10" rx="2"/>
-              <rect class="f2" x="52" y="64" width="114" height="10" rx="2"/>
-              <rect class="f3" x="58" y="31" width="22" height="4" rx="2"/>
-              <rect class="f2b" x="58" y="49" width="22" height="4" rx="2"/>
-              <rect class="f2b" x="58" y="67" width="22" height="4" rx="2"/>
-            </svg>
+          <div class="shot">
+            <img src="images/mechanic.webp" alt="Mechanic Shop's Clean Architecture layers: Blazor client and API, Infrastructure, Application and Domain, on .NET 9" width="960" height="480" loading="lazy">
           </div>
           <div>
             <h3><a href="https://github.com/AboodAlkhaldi/Mechanic-Shop-Management" target="_blank" rel="noopener">Mechanic Shop<span class="arrow" aria-hidden="true">↗</span></a></h3>
